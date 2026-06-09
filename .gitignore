@@ -3,3 +3,8 @@
 uv.lock
 visualization-env
 .venv
+
+# Local edits to course materials — do not commit
+*.pdf
+*.pptx
+*.ppt

@@ -7,31 +7,86 @@
 - Data visualizations are important tools for communication and convincing; we need to be able to evaluate the ways that data are presented in visual form to be critical consumers of information 
 - To test your evaluation skills, locate two public data visualizations online, one good and one bad  
     - You can find data visualizations at https://public.tableau.com/app/discover or https://datavizproject.com/, or anywhere else you like! 
-- For each visualization (good and bad):  
-    - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
-      ```
-      Your answer...
+- For each visualization (good and bad), explain why you classified it the way you did, and how it could be improved.
+- Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 300 words for your good example and 500 for your bad example)
 
+---
 
+## Good Visualization: Gapminder "Health vs. Wealth of Nations" (Bubble Chart)
 
+**Source:** Gapminder Foundation. (2023). *Gapminder Tools — Bubble Chart*. https://www.gapminder.org/tools/#$chart-type=bubbles
 
+**Why is it good?**
 
+```
+This visualization is effective for three reasons.
 
+First, it encodes four variables simultaneously using appropriate visual channels:
+income per person (x-axis), life expectancy (y-axis), population (bubble size), and
+world region (color). Position encodings are the most perceptually accurate channel
+for quantitative data, consistent with Cleveland & McGill's (1984) hierarchy of
+graphical perception.
 
-      ```
-    - How could this data visualization have been improved?  
-      ```
-      Your answer...
+Second, it maintains a high data-ink ratio with no unnecessary decoration or chartjunk,
+in line with Tufte's (2001) principle of maximizing data-ink.
 
+Third, the animated timeline communicates 200+ years of global development as a
+narrative without cluttering the static view. Cairo (2019) argues that effective
+visualizations guide the viewer through a story — the play function achieves this
+without adding visual complexity.
+```
 
+**How could it be improved?**
 
+```
+1. The default color palette uses red-green contrast, which is inaccessible to
+   red-green color-blind viewers (~8% of males). A perceptually uniform qualitative
+   palette (e.g., ColorBrewer) would improve equity and accessibility.
 
+2. Human perception of bubble area is less accurate than position (Cleveland & McGill,
+   1984). A persistent tooltip or supplementary data table would reduce ambiguity for
+   viewers making precise population comparisons.
+```
 
+---
 
-      
-      ```
-- Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 
-300 words for your good example and 500 for your bad example)
+## Bad Visualization: Nested Bubble Chart (DataVizProject)
+
+**Source:** DataVizProject. (n.d.). *Example visualization*. https://datavizproject.com/wp-content/uploads/examples/gSCDQ.gif
+
+**Why is it bad?**
+
+```
+This visualization is ineffective for three reasons.
+
+First, it is overly complex. The chart presents too many elements simultaneously,
+creating high cognitive load. Tufte (2001) warns against visualizations where the
+design obscures rather than reveals the data; the density of overlapping elements here
+makes it difficult to extract any clear takeaway.
+
+Second, the hierarchical nesting relationships are unclear. Viewers cannot easily
+determine which elements are parent categories and which are subcategories. Cairo (2019)
+emphasizes that effective hierarchical visualizations must make structure legible at a
+glance; this one requires sustained effort with no guarantee of correct interpretation.
+
+Third, the visual aesthetic actively hinders comprehension. The color scheme and layout
+do not follow Gestalt principles (proximity, similarity), making the chart difficult to
+parse and unlikely to engage a general audience.
+```
+
+**How could it be improved?**
+
+```
+1. Replace the nested structure with a treemap or a simple indented tree diagram.
+   Both alternatives make hierarchical levels explicit through spatial containment or
+   indentation, reducing the interpretive burden (Cairo, 2019).
+
+2. Reduce the number of simultaneously visible categories. Applying progressive
+   disclosure — showing top-level categories first with drill-down on demand — would
+   lower cognitive load while preserving access to detail (Tufte, 2001).
+```
+
+---
 
 ### Why am I doing this assignment?:
 
